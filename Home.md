@@ -1,0 +1,48 @@
+# [燃气检测系统](https://haas.iot.aliyun.com/solution/detail/solution?versionId=800A7CBECC59649A00000002&dataId=800A7CBECC59649A)
+![image](https://user-images.githubusercontent.com/78364027/223045508-c827026d-7304-4b83-af5a-d2ca0c0a0893.png)
+## 背景介绍
+天然气是国人目前家庭里边烹饪和取暖所用的主要燃料，其主要成分是甲烷（CH4），同时还含有少量的丙烷、乙烷、丁烷等其他少量气体。天然气本身无色无味，密度比空气小。如果发生天然气泄漏，其在空气中浓度达到5%～15%时，遇到明火就会爆炸。如今天然气普及，每年由于因使用不当、人为因素（忘记关闭开关）造成的燃气泄漏爆炸事故接连不断。
+## 方案
+### 硬件电路
+<html>
+<body>
+<!--StartFragment-->
+
+硬件 | MQ2烟雾传感器 | RGB三色LED | 乐鑫ESP32开发板 |
+-- | -- | -- | -- | -- | --
+端口标识 | GND | GND | GND |
+  | VCC | - | 3V3 |
+  | DAT | - | VP |
+  | - | R | 25 |
+  | - | G | 26 |
+  | - | B | 27 |
+硬件说明 | 硬件积木说明 | 高电平触发LED亮灯 | 快速开始详细端口定义 | 
+
+<!--EndFragment-->
+</body>
+</html>
+####  主控
+使用[esp32s](https://haas.iot.aliyun.com/solution/detail/hardware?spm=a2cpu.b17028610.0.0.17a360b1bsqQiA&versionId=800C9562896F994200000001&dataId=800C9562896F9942)，能够通过wifi连接阿里云IoT平台。
+#### 传感器
+使用[mq2传感器](https://haas.iot.aliyun.com/solution/detail/hardware?spm=a2cpu.b17028610.0.0.17a360b1bsqQiA&versionId=800CEE990B95992200000002&dataId=800CEE990B959922)
+#### RGB
+RGB LED
+#### 蜂鸣器
+报警
+硬件	MQ2
+烟雾传感器	RGB
+三色LED	乐鑫
+ESP32开发板	安信可
+NODEMCU-32S开发板	01Studio
+pyWiFi-ESP32开发板
+端口标识	GND	GND	GND	GND	GND
+VCC	-	3V3	3V3	3V3
+DAT	-	VP	SVP	36
+-	R	25	P25	25
+-	G	26	P26	26
+-	B	27	P27	27
+硬件说明	[硬件积木说明](https://haas.iot.aliyun.com/solution/detail/hardware?versionId=800CEE990B95992200000002&dataId=800CEE990B959922)	高电平触发
+LED亮灯	[快速开始](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup)
+[详细端口定义](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup?id=%E4%B9%90%E9%91%AB-esp32_devkitc)	[快速开始](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup)
+[详细端口定义](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup?id=%e5%ae%89%e4%bf%a1%e5%8f%af-nodemcu-32)	[快速开始](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup)
+[详细端口定义](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup?id=_01studio-pywifi-esp32)
