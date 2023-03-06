@@ -41,3 +41,6 @@ LED亮灯	[快速开始](https://haas.iot.aliyun.com/haasapi/index.html?#/Python
 [详细端口定义](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup?id=_01studio-pywifi-esp32)
 ## 嵌入式软件
 烧写[esp32](https://haas.iot.aliyun.com/haasapi/index.html?spm=a2cpu.b17028610.0.0.17a360b1bsqQiA#/Python/docs/zh-CN/startup/ESP32_startup?id=%E4%B9%90%E9%91%AB-esp32_devkitc)的固件
+
+## 云端
+参考[Haas的示例](https://haas.iot.aliyun.com/solution/detail/solution?versionId=800A7CBECC59649A00000002&dataId=800A7CBECC59649A)，创建产品后导入物模型即可。
