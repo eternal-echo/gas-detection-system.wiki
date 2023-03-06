@@ -2,8 +2,8 @@
 ![image](https://user-images.githubusercontent.com/78364027/223045508-c827026d-7304-4b83-af5a-d2ca0c0a0893.png)
 ## 背景介绍
 天然气是国人目前家庭里边烹饪和取暖所用的主要燃料，其主要成分是甲烷（CH4），同时还含有少量的丙烷、乙烷、丁烷等其他少量气体。天然气本身无色无味，密度比空气小。如果发生天然气泄漏，其在空气中浓度达到5%～15%时，遇到明火就会爆炸。如今天然气普及，每年由于因使用不当、人为因素（忘记关闭开关）造成的燃气泄漏爆炸事故接连不断。
-## 方案
-### 硬件电路
+
+## 硬件电路
 硬件 | MQ2烟雾传感器 | RGB三色LED | 乐鑫ESP32开发板 |
 ---- | ------------ | --------- | -------------- |
 端口标识 | GND | GND | GND |
@@ -39,3 +39,5 @@ LED亮灯	[快速开始](https://haas.iot.aliyun.com/haasapi/index.html?#/Python
 [详细端口定义](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup?id=%E4%B9%90%E9%91%AB-esp32_devkitc)	[快速开始](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup)
 [详细端口定义](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup?id=%e5%ae%89%e4%bf%a1%e5%8f%af-nodemcu-32)	[快速开始](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup)
 [详细端口定义](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup?id=_01studio-pywifi-esp32)
+## 嵌入式软件
+烧写[esp32](https://haas.iot.aliyun.com/haasapi/index.html?spm=a2cpu.b17028610.0.0.17a360b1bsqQiA#/Python/docs/zh-CN/startup/ESP32_startup?id=%E4%B9%90%E9%91%AB-esp32_devkitc)的固件
