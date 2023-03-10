@@ -46,7 +46,7 @@ LED亮灯	[快速开始](https://haas.iot.aliyun.com/haasapi/index.html?#/Python
 ## 嵌入式软件
 在vsocode中，安装haas插件，并且根据提示安装相关的工具如git和conda。  
   
-使用haas插件烧写[esp32](https://haas.iot.aliyun.com/haasapi/index.html?spm=a2cpu.b17028610.0.0.17a360b1bsqQiA#/Python/docs/zh-CN/startup/ESP32_startup?id=%E4%B9%90%E9%91%AB-esp32_devkitc)的[固件](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/startup)，。  
+参考[教程](https://haas.iot.aliyun.com/haasapi/index.html?spm=a2cpu.b17028610.0.0.17a360b1bsqQiA#/Python/docs/zh-CN/startup/ESP32_startup?id=%e4%b8%89%e3%80%81%e5%9b%ba%e4%bb%b6%e7%83%a7%e5%bd%95)，使用haas插件烧写[esp32](https://haas.iot.aliyun.com/haasapi/index.html?spm=a2cpu.b17028610.0.0.17a360b1bsqQiA#/Python/docs/zh-CN/startup/ESP32_startup?id=%E4%B9%90%E9%91%AB-esp32_devkitc)的[固件](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/startup)。烧写时需要摁一下boot键。  
 
 然后修改wifi和mqtt三元组。
 ![image](https://user-images.githubusercontent.com/78364027/224218453-bf11ae95-cee3-4e70-b125-d73ee0329af7.png)
