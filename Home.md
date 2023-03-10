@@ -44,7 +44,18 @@ LED亮灯	[快速开始](https://haas.iot.aliyun.com/haasapi/index.html?#/Python
 [详细端口定义](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup?id=%e5%ae%89%e4%bf%a1%e5%8f%af-nodemcu-32)	[快速开始](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup)
 [详细端口定义](https://haas.iot.aliyun.com/haasapi/index.html?#/Python/docs/zh-CN/startup/ESP32_startup?id=_01studio-pywifi-esp32)
 ## 嵌入式软件
-烧写[esp32](https://haas.iot.aliyun.com/haasapi/index.html?spm=a2cpu.b17028610.0.0.17a360b1bsqQiA#/Python/docs/zh-CN/startup/ESP32_startup?id=%E4%B9%90%E9%91%AB-esp32_devkitc)的固件
+在vsocode中，使用haas插件烧写[esp32](https://haas.iot.aliyun.com/haasapi/index.html?spm=a2cpu.b17028610.0.0.17a360b1bsqQiA#/Python/docs/zh-CN/startup/ESP32_startup?id=%E4%B9%90%E9%91%AB-esp32_devkitc)的固件，安装插件后会弹出安装haas相关工具的提示，会自动安装conda。  
+
+然后修改wifi和mqtt三元组。
+![image](https://user-images.githubusercontent.com/78364027/224218358-c96a6d90-9198-4cf3-a784-36a369d16b6d.png)
+
+
+本开发板使用了CP2102串口芯片，需要安装[驱动](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)。
+![image](https://user-images.githubusercontent.com/78364027/224217643-247bcb8d-e711-44c6-84c7-2ad43f92096d.png)
+安装后检查设备管理器的串口驱动是否正常：
+![image](https://user-images.githubusercontent.com/78364027/224217731-2b38843c-ddd7-4c6b-a0b7-60d3b8bf5a60.png)
+vscode中点击部署运行，即可烧录。
+![image](https://user-images.githubusercontent.com/78364027/224218273-f4c75fac-d990-4ca8-9c44-b304d0fa026b.png)
 
 ## 云端
 参考[Haas的示例](https://haas.iot.aliyun.com/solution/detail/solution?versionId=800A7CBECC59649A00000002&dataId=800A7CBECC59649A)，创建产品后导入物模型即可。
