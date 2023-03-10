@@ -10,7 +10,7 @@
 ## 硬件电路
 ![image](https://user-images.githubusercontent.com/78364027/224234974-d08955d4-8c5f-4526-8f1c-0084f3a32940.png)
 
-硬件 | MQ2烟雾传感器 | RGB三色LED | 乐鑫ESP32开发板 |
+硬件 | [MQ2烟雾传感器](https://www.dfrobot.com.cn/goods-539.html) | RGB三色LED | 乐鑫ESP32开发板 |
 ---- | ------------ | --------- | -------------- |
 端口标识 | GND | GND | GND |
   | VCC | - | 3V3 |
